@@ -3,7 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Halo%2C+saya+NAMA_KAMU+%F0%9F%91%8B;Informatics+Student+%7C+Backend+Developer;Membangun+REST+API+yang+rapi+%26+aman" alt="Typing SVG" />
 
 ![Profile Views](https://komarev.com/ghpvc/?username=USERNAME_GITHUB&label=Profile+Views&color=0e75b6&style=flat)
-[![Followers](https://img.shields.io/github/followers/USERNAME_GITHUB?style=social)](https://github.com/USERNAME_GITHUB)
+[![Followers](https://img.shields.io/github/followers/brianafarasel?style=social)](https://github.com/brianafarasel)
 
 </div>
 
