@@ -11,11 +11,10 @@
 
 ## 👨‍💻 Tentang Saya
 
-- 🎓 Mahasiswa **Informatika**, Fakultas Ilmu Komputer, **UPN "Veteran" Jawa Timur**
-- 🔭 Sedang fokus belajar **Pemrograman API** dan pengembangan **backend**
-- 🌱 Sedang mendalami: Laravel, autentikasi API (Sanctum), dan desain database MySQL
-- 📍 Surabaya, Jawa Timur 🇮🇩
-- 📫 Hubungi saya: EMAIL_KAMU
+Informatics student at UPN "Veteran" Jawa Timur with a strong passion for web development, UI/UX design, and artificial intelligence. Experienced in building interactive front-end applications, designing user-centric mobile and web platforms, and implementing machine learning models (such as Multilayer Perceptron neural networks).
+Always eager to learn new technologies, collaborate on innovative projects, and explore how software engineering can solve real-world problems.
+Mojokerto, Jawa Timur, Indonesia
+Hubungi saya: brianew0702@gmail.com
 
 ---
 
