@@ -11,18 +11,18 @@
 
 ---
 
-## 👨‍💻 Tentang Saya
+## Tentang Saya
 
 Informatics student at UPN "Veteran" Jawa Timur with a strong passion for web development, UI/UX design, and artificial intelligence. Experienced in building interactive front-end applications, designing user-centric mobile and web platforms, and implementing machine learning models (such as Multilayer Perceptron neural networks).
 
 Always eager to learn new technologies, collaborate on innovative projects, and explore how software engineering can solve real-world problems.
 
-- 📍 Trawas, Mojokerto, Jawa Timur, Indonesia
-- 📫 Gmail: [brianew0702@gmail.com](mailto:brianew0702@gmail.com)
+-  Trawas, Mojokerto, Jawa Timur, Indonesia
+-  Gmail: [brianew0702@gmail.com](mailto:brianew0702@gmail.com)
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Bahasa Pemrograman & Framework**
 
@@ -45,7 +45,7 @@ Always eager to learn new technologies, collaborate on innovative projects, and 
 
 ---
 
-## 📌 Proyek Unggulan
+##  Proyek Unggulan
 
 | Proyek | Deskripsi | Teknologi |
 |--------|-----------|-----------|
@@ -54,7 +54,7 @@ Always eager to learn new technologies, collaborate on innovative projects, and 
 
 ---
 
-## 📊 Statistik GitHub
+##  Statistik GitHub
 
 <div align="center">
 
@@ -67,7 +67,7 @@ Always eager to learn new technologies, collaborate on innovative projects, and 
 
 ---
 
-## 🤝 Ayo Terhubung
+##  Ayo Terhubung
 
 <div align="center">
 
