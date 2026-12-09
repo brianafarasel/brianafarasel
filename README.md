@@ -40,7 +40,7 @@ Always eager to learn new technologies, collaborate on innovative projects, and 
 
 <p>
   <img src="https://skillicons.dev/icons?i=vscode,postman,git,github&perline=4" alt="Tools" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xampp/xampp-original.svg" width="48" height="48" alt="XAMPP" />
+ <img src="https://cdn.simpleicons.org/xampp/FB7A24" width="48" height="48" alt="XAMPP" />
 </p>
 
 ---
@@ -54,16 +54,7 @@ Always eager to learn new technologies, collaborate on innovative projects, and 
 
 ---
 
-##  Statistik GitHub
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=brianafarasel&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brianafarasel&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://streak-stats.demolab.com?user=brianafarasel&theme=tokyonight&hide_border=true" />
-
-</div>
 
 ---
 
