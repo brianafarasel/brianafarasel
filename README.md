@@ -55,7 +55,7 @@
 ![Brian's github stats](https://github-vercel-deployment-seven.vercel.app/api?username=brianafarasel&show_icons=true&theme=github_dark_dimmed&rank_icon=github)-->
 
 ### GitHub Contribution Graph <picture style="margin-right: 10px;"><img src="https://github.com/Aurorp1g/Aurorp1g/raw/main/Statistics.gif" width="30" alt="Statistics"></picture>
-[![Brian's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=brianafarasel&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Brian's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=<username>&theme=dracula))
 
 #
 
