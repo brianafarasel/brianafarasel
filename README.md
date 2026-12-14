@@ -42,7 +42,7 @@
 
 ### Open Source Projects <picture style="margin-right: 10px;"><img src="https://github.com/Aurorp1g/Aurorp1g/raw/main/Software_Tools.gif" width="70" alt="Software_Tools"></picture>
 [![](https://github-vercel-deployment-seven.vercel.app/api/pin/?username=brianafarasel&repo=API-Daftar-Saham-ID&theme=github_dark_dimmed)](https://github.com/brianafarasel/API-Daftar-Saham-ID)
-[![](https://github-vercel-deployment-seven.vercel.app/api/pin/?username=brianafarasel&repo=Brian-Cafe&theme=github_dark_dimmed)](https://github.com/brianafarasel/Brian-Cafe)
+[![](https://github-vercel-deployment-seven.vercel.app/api/pin/?username=brianafarasel&repo=Dashboard-Cafe&theme=github_dark_dimmed)](https://github.com/brianafarasel/Dashboard-Cafe)
 [![](https://github-vercel-deployment-seven.vercel.app/api/pin/?username=brianafarasel&repo=SPORT-BOOKING&theme=github_dark_dimmed)](https://github.com/brianafarasel/SPORT-BOOKING)
 [![](https://github-vercel-deployment-seven.vercel.app/api/pin/?username=brianafarasel&repo=LibraryHub&theme=github_dark_dimmed)](https://github.com/brianafarasel/LibraryHub)
 <br>
