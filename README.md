@@ -51,16 +51,16 @@
 ### Programming Languages <picture style="margin-right: 10px;"><img src="https://github.com/Aurorp1g/Aurorp1g/raw/main/Statistics.gif" width="30" alt="Statistics"></picture>
 <img align="center" src="https://github-vercel-deployment-seven.vercel.app/api/top-langs?username=brianafarasel&show_icons=true&locale=en&layout=compact&langs_count=11&theme=github_dark_dimmed" alt="brianafarasel" width="350" height="250">
 
-<!--### GitHub Stats <picture style="margin-right: 10px;"><img src="https://github.com/Aurorp1g/Aurorp1g/raw/main/Statistics.gif" width="30" alt="Statistics"></picture>
-![Brian's github stats](https://github-vercel-deployment-seven.vercel.app/api?username=brianafarasel&show_icons=true&theme=github_dark_dimmed&rank_icon=github)-->
+<!--
+### GitHub Stats <picture style="margin-right: 10px;"><img src="https://github.com/Aurorp1g/Aurorp1g/raw/main/Statistics.gif" width="30" alt="Statistics"></picture>
+![Brian's github stats](https://github-vercel-deployment-seven.vercel.app/api?username=brianafarasel&show_icons=true&theme=github_dark_dimmed&rank_icon=github)
 
-<!--### GitHub Contribution Graph <picture style="margin-right: 10px;"><img src="https://github.com/Aurorp1g/Aurorp1g/raw/main/Statistics.gif" width="30" alt="Statistics"></picture>
-[![Brian's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=<brianafarasel>&theme=dracula))-->
+### GitHub Contribution Graph <picture style="margin-right: 10px;"><img src="https://github.com/Aurorp1g/Aurorp1g/raw/main/Statistics.gif" width="30" alt="Statistics"></picture>
+[![Brian's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=brianafarasel&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
+-->
 
 #
 
-![footer](<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,100:4A00E0&height=140&section=footer" width="100%"/>)
-![footer_wave](<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,100:4A00E0&height=140&section=footer" width="100%"/>)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,100:4A00E0&height=140&section=footer" width="100%"/>
 
 -----
-
