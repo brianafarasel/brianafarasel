@@ -54,13 +54,13 @@
 <!--### GitHub Stats <picture style="margin-right: 10px;"><img src="https://github.com/Aurorp1g/Aurorp1g/raw/main/Statistics.gif" width="30" alt="Statistics"></picture>
 ![Brian's github stats](https://github-vercel-deployment-seven.vercel.app/api?username=brianafarasel&show_icons=true&theme=github_dark_dimmed&rank_icon=github)-->
 
-### GitHub Contribution Graph <picture style="margin-right: 10px;"><img src="https://github.com/Aurorp1g/Aurorp1g/raw/main/Statistics.gif" width="30" alt="Statistics"></picture>
-[![Brian's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=<brianafarasel>&theme=dracula))
+<!--### GitHub Contribution Graph <picture style="margin-right: 10px;"><img src="https://github.com/Aurorp1g/Aurorp1g/raw/main/Statistics.gif" width="30" alt="Statistics"></picture>
+[![Brian's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=<brianafarasel>&theme=dracula))-->
 
 #
 
-![footer](<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6a88,100:ff99ac&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&fontAlignY=65" width="100%"/>)
-![footer_wave](<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6a88,100:ff99ac&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&fontAlignY=65" width="100%"/>)
+![footer](<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,100:4A00E0&height=140&section=footer" width="100%"/>)
+![footer_wave](<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,100:4A00E0&height=140&section=footer" width="100%"/>)
 
 -----
 
