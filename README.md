@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/brianafarasel">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Futura&color=cyan&size=25&center=true&vCenter=true&width=1100&height=40&lines=Hello%2C+I%27m+Brian+Afarasel+%F0%9F%91%8B;Informatics+Student+at+UPN+Veteran+Jawa+Timur+👨‍🎓;Full+Stack+Developer+%26+AI+Enthusiast+👨‍💻;Building+Modern+Web+Applications+%26+Interactive+Digital+Solutions+🚀;Welcome+to+My+Github%20🍨;">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Futura&color=cyan&size=25&center=true&vCenter=true&width=1100&height=40&lines=Hello%2C+I%27m+Brian+Afarasel+%F0%9F%91%8B;Informatics+Student+at+UPN+Veteran+Jawa+Timur+;Full+Stack+Developer+%26+AI+Enthusiast+;Building+Modern+Web+Applications+%26+Interactive+Digital+Solutions+;Welcome+to+My+Github%20;">
   </a>
 </p>
 
@@ -12,26 +12,26 @@
 
 <div><img align="right" alt="GIF" src="https://github.com/Aurorp1g/Aurorp1g/raw/main/cartoon.webp" width="300" height="auto" /></div>
 
-- Hi everyone, I'm Brian Afarasel 👋
-- Currently an Informatics undergraduate at UPN “Veteran” Jawa Timur 👨‍🎓
-- I build web applications end to end: database design, REST APIs, and clean user interfaces 👨‍💻
-- Interested in web development, UI/UX, and AI / machine learning 🚀
-- Welcome to my GitHub 🍧
+- Hi everyone, I'm Brian Afarasel 
+- Currently an Informatics undergraduate at UPN “Veteran” Jawa Timur 
+- I build web applications end to end: database design, REST APIs, and clean user interfaces 
+- Interested in web development, UI/UX, and AI / machine learning 
+- Welcome to my GitHub 
 
 
-### My Portfolio 🌐
+### My Portfolio 
 <a href="https://brianafarasel.github.io">
   <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-brianafarasel.github.io-6c7bff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio">
 </a>
 
 
-### Contact 💻
-- <a href="mailto:brianew0702@gmail.com"><img height="22" width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg"></a>: brianew0702@gmail.com 📧
+### Contact 
+- <a href="mailto:brianew0702@gmail.com"><img height="22" width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg"></a>: brianew0702@gmail.com 
 <!--- <a href="https://github.com/brianafarasel"><img height="22" width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"></a>: This is my GitHub profile 🌐-->
-- <a href="https://www.instagram.com/brian.nobrain_/"><img height="22" width="22" src="./instagram.svg"></a>: [@brian.nobrain_](https://www.instagram.com/brian.nobrain_/) on Instagram 📸
+- <a href="https://www.instagram.com/brian.nobrain_/"><img height="22" width="22" src="./instagram.svg"></a>: [@brian.nobrain_](https://www.instagram.com/brian.nobrain_/) on Instagram 
 <!--- <a href="https://brianafarasel.github.io"><img height="22" width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg"></a>: [brianafarasel.github.io](https://brianafarasel.github.io) is my portfolio website ✨-->
 
-### Tech Stack 🛠️
+### Tech Stack 
 ![Python](https://img.shields.io/badge/-Python-%23fcc624?style=flat&logo=Python)
 ![C](https://img.shields.io/badge/-C-%2313c9ae?style=flat&logo=C&logoColor=ffffff)
 ![C++](https://img.shields.io/badge/-C++-%2300599C?style=flat&logo=c%2B%2B&logoColor=ffffff )
