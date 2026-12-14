@@ -27,9 +27,9 @@
 
 ### Contact 💻
 - <a href="mailto:brianew0702@gmail.com"><img height="22" width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg"></a>: brianew0702@gmail.com 📧
-<!--- <a href="https://github.com/brianafarasel"><img height="22" width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"></a>: This is my GitHub profile 🌐
-- <a href="https://brianafarasel.github.io"><img height="22" width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg"></a>: [brianafarasel.github.io](https://brianafarasel.github.io) is my portfolio website ✨-->
-- <a href="https://www.instagram.com/brian.nobrain_/"><img height="22" width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/instagram/instagram-original.svg"></a>: [@brian.nobrain_](https://www.instagram.com/brian.nobrain_/) on Instagram 📸
+<!--- <a href="https://github.com/brianafarasel"><img height="22" width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"></a>: This is my GitHub profile 🌐-->
+- <a href="https://www.instagram.com/brian.nobrain_/"><img height="22" width="22" src="./instagram.svg"></a>: [@brian.nobrain_](https://www.instagram.com/brian.nobrain_/) on Instagram 📸
+<!--- <a href="https://brianafarasel.github.io"><img height="22" width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg"></a>: [brianafarasel.github.io](https://brianafarasel.github.io) is my portfolio website ✨-->
 
 ### Tech Stack 🛠️
 ![Python](https://img.shields.io/badge/-Python-%23fcc624?style=flat&logo=Python)
