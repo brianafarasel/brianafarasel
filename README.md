@@ -1,6 +1,6 @@
 <img align="right" src="https://count.getloli.com/get/@:brianafarasel?theme=moebooru">
 
-## A Hardworking Informatics Student — Brian.Afarasel <img src="https://github.com/Aurorp1g/Aurorp1g/raw/main/cartoon.gif" alt="Hi" width="70" /> 
+## A Hardworking Informatics Student — Brian Afarasel <img src="https://github.com/Aurorp1g/Aurorp1g/raw/main/cartoon.gif" alt="Hi" width="70" /> 
 
 <p align="center">
   <a href="https://github.com/brianafarasel">
