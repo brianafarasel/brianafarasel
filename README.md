@@ -49,7 +49,7 @@ Always eager to learn new technologies, collaborate on innovative projects, and 
 
 | Proyek | Deskripsi | Teknologi |
 |--------|-----------|-----------|
-| [**API Daftar Saham Indonesia**](https://github.com/brianafarasel/NAMA_REPO) | REST API untuk data saham Indonesia dengan autentikasi dan monitoring | Laravel, MySQL, Sanctum |
+| [**API Daftar Saham Indonesia**](https://github.com/brianafarasel/API-Daftar-Saham-Indonesia) | REST API untuk data saham Indonesia dengan autentikasi dan monitoring | Laravel, MySQL, Sanctum |
 
 
 ---
