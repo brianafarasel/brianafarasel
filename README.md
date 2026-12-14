@@ -44,6 +44,7 @@
 [![](https://github-vercel-deployment-seven.vercel.app/api/pin/?username=brianafarasel&repo=API-Daftar-Saham-Indonesia&theme=github_dark_dimmed)](https://github.com/brianafarasel/API-Daftar-Saham-Indonesia)
 [![](https://github-vercel-deployment-seven.vercel.app/api/pin/?username=brianafarasel&repo=Brian-Cafe&theme=github_dark_dimmed)](https://github.com/brianafarasel/Brian-Cafe)
 [![](https://github-vercel-deployment-seven.vercel.app/api/pin/?username=brianafarasel&repo=SPORT-BOOKING&theme=github_dark_dimmed)](https://github.com/brianafarasel/SPORT-BOOKING)
+[![](https://github-vercel-deployment-seven.vercel.app/api/pin/?username=brianafarasel&repo=LibraryHub&theme=github_dark_dimmed)](https://github.com/brianafarasel/LibraryHub)
 <br>
 
 <div><img align="right" alt="GIF" src="https://github.com/Aurorp1g/Aurorp1g/raw/main/Right_Side.gif" width="300" height="auto" /></div>
