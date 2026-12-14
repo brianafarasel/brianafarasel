@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/brianafarasel">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Futura&color=cyan&size=25&center=true&vCenter=true&width=1100&height=40&lines=Hello%2C+I%27m+Brian+Afarasel+%F0%9F%91%8B;Informatics+Student+at+UPN+Veteran+Jawa+Timur+;Full+Stack+Developer+%26+AI+Enthusiast+;Building+Modern+Web+Applications+%26+Interactive+Digital+Solutions+;Welcome+to+My+Github%20;">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Futura&color=cyan&size=25&center=true&vCenter=true&width=1100&height=40&lines=Hello%2C+I%27m+Brian+Afarasel;Informatics+Student+at+UPN+Veteran+Jawa+Timur+;Full+Stack+Developer+%26+AI+Enthusiast+;Building+Modern+Web+Applications+%26+Interactive+Digital+Solutions+;Welcome+to+My+Github%20;">
   </a>
 </p>
 
