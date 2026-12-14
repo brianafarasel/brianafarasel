@@ -19,9 +19,16 @@
 - Welcome to my GitHub 🍧
 
 
+### My Portfolio 🌐
+<a href="https://brianafarasel.github.io">
+  <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-brianafarasel.github.io-6c7bff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio">
+</a>
+
+
 ### Contact 💻
 - <a href="mailto:brianew0702@gmail.com"><img height="22" width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg"></a>: brianew0702@gmail.com 📧
 - <a href="https://github.com/brianafarasel"><img height="22" width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"></a>: This is my GitHub profile 🌐
+- <a href="https://brianafarasel.github.io"><img height="22" width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg"></a>: [brianafarasel.github.io](https://brianafarasel.github.io) is my portfolio website ✨
 
 ### Tech Stack 🛠️
 ![Python](https://img.shields.io/badge/-Python-%23fcc624?style=flat&logo=Python)
@@ -62,6 +69,8 @@
 
 #
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,100:4A00E0&height=140&section=footer" width="100%"/>
+<p align="center">
+  <img src="./footer.svg" alt="Cute chibi character waving: Thanks for visiting!" width="100%">
+</p>
 
 -----
