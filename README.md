@@ -36,7 +36,7 @@ I'm an Informatics student at the Faculty of Computer Science, **UPN â€œVeteranâ
 
 ## Real-time Activity Widgets
 
-> Replace `YOUR_GITHUB_ID` with your numeric GitHub user ID (see https://api.github.com/users/brianafarasel, field `"id"`).
+> Replace `brianafarasel` with your numeric GitHub user ID (see https://api.github.com/users/brianafarasel, field `"id"`).
 
 | Currently Working On - Last 28 days |
 | ----------- |
