@@ -1,53 +1,62 @@
-<h1 align="center">Hello Guys! I'm Brian Afarasel 👁️</h1>
+## Hello Guys! I'm Brian Afarasel 👁️
 
-<h3 align="center">Informatics Student at UPN “Veteran” Jawa Timur | Full Stack Developer | AI Enthusiast | Building Modern Web Applications & Interactive Digital Solutions</h3>
-
-<h4 align="center">
-  <a href="https://github.com/brianafarasel?tab=repositories">Repositories</a>
-  •
-  <a href="https://ossinsight.io/analyze/brianafarasel">Developer Analytics</a>
-  •
-  <a href="mailto:brianew0702@gmail.com">Email</a>
-</h4>
-
-## Introduction
-
-I'm an Informatics student at the Faculty of Computer Science, **UPN “Veteran” Jawa Timur**. I enjoy building web applications end to end, from database design and REST APIs to clean, user-friendly interfaces. My interests are **web development**, **UI/UX**, and **AI / machine learning**.
-
-## Tech Stack
-
-<p>
-  <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-  <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />
-  <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" />
-  <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
-  <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-  <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" />
-  <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
-  <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-  <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
-  <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" />
+<p align="center">
+  <a href="https://github.com/brianafarasel">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Futura&color=cyan&size=25&center=true&vCenter=true&width=1100&height=40&lines=Hello%2C+I%27m+Brian+Afarasel+%F0%9F%91%8B;Informatics+Student+at+UPN+Veteran+Jawa+Timur+%F0%9F%91%A8%E2%80%8D%F0%9F%8E%93;Full+Stack+Developer+%26+AI+Enthusiast+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB;Building+Modern+Web+Applications+%26+Interactive+Digital+Solutions+%F0%9F%9A%80;Welcome+to+My+Github+%F0%9F%8D%A8;">
+  </a>
 </p>
 
-## Featured Projects
+### About Me
 
-- **LibraryHub** – a web-based digital library management system (June 2026). Handled system concept, book data processing, and the user interface. Built with `PHP` `MySQL` `HTML` `CSS` `JavaScript`.
-- **Saham API** – a REST API for the list of Indonesian stocks (829 entries) with CRUD, search, statistics, Bearer token authentication (Laravel Sanctum), and monitoring of Latency, Traffic, Errors, and Saturation. Built with `Laravel` `MySQL`.
+- Hi, I'm Brian Afarasel 👋
+- Informatics student at the Faculty of Computer Science, UPN “Veteran” Jawa Timur 👨‍🎓
+- I enjoy building web applications end to end: database design, REST APIs, and clean user interfaces 👨‍💻
+- Interested in web development, UI/UX, and AI / machine learning 🚀
+- Welcome to my GitHub 🍧
 
-## Real-time Activity Widgets
+### Contact 💻
 
-> Replace `brianafarasel` with your numeric GitHub user ID (see https://api.github.com/users/brianafarasel, field `"id"`).
+<a href="mailto:brianew0702@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/brianafarasel"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
-| Currently Working On - Last 28 days |
-| ----------- |
-|<img src="https://next.ossinsight.io/widgets/official/compose-currently-working-on/thumbnail.png?activity_type=all&user_id=YOUR_GITHUB_ID&image_size=auto" />|
+### Tech Stack 🛠️
 
-## Contact
+![Python](https://img.shields.io/badge/-Python-%23fcc624?style=flat&logo=Python)
+![C](https://img.shields.io/badge/-C-%2313c9ae?style=flat&logo=C&logoColor=ffffff)
+![C++](https://img.shields.io/badge/-C++-%2300599C?style=flat&logo=c%2B%2B&logoColor=ffffff)
+![SQL](https://img.shields.io/badge/-SQL-%23336791?style=flat&logo=postgresql&logoColor=ffffff)
+![PHP](https://img.shields.io/badge/-PHP-%23777BB4?style=flat&logo=php&logoColor=ffffff)
+![JavaScript](https://img.shields.io/badge/-JavaScript-%23F7DF1C?style=flat&logo=javascript&logoColor=000000&labelColor=%23ECD83E&color=%23ECD83E)
+![HTML5](https://img.shields.io/badge/-HTML5-%23E34C26?style=flat&logo=html5&logoColor=ffffff)
+![CSS3](https://img.shields.io/badge/-CSS3-%23197CBE?style=flat&logo=css)
+![Laravel](https://img.shields.io/badge/-Laravel-%23FF2D20?style=flat&logo=laravel&logoColor=ffffff)
+![MySQL](https://img.shields.io/badge/-MySQL-%234479A1?style=flat&logo=MySQL&logoColor=ffffff)
+![Git](https://img.shields.io/badge/-Git-%23ED5A47?style=flat&logo=git&logoColor=%23ffffff)
+![GitHub](https://img.shields.io/badge/-GitHub-%2320232a?style=flat&logo=github)
+![VS Code](https://img.shields.io/badge/-VSCode-007ACC?style=flat&logo=vscode&logoColor=white)
+![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 
-<a href="https://github.com/brianafarasel" target="_blank">
-<img src="https://img.shields.io/badge/github-%2300acee.svg?color=181717&style=for-the-badge&logo=github&logoColor=white" alt="github" style="margin-bottom: 5px;" />
-</a>
+### Featured Projects 📌
 
-<a href="mailto:brianew0702@gmail.com" target="_blank">
-<img src="https://img.shields.io/badge/gmail-%2300acee.svg?color=EA4335&style=for-the-badge&logo=gmail&logoColor=white" alt="gmail" style="margin-bottom: 5px;" />
-</a>
+[![](https://github-readme-stats.vercel.app/api/pin/?username=brianafarasel&repo=API-Daftar-Saham-Indonesia&theme=github_dark_dimmed)](https://github.com/brianafarasel/API-Daftar-Saham-Indonesia)
+[![](https://github-readme-stats.vercel.app/api/pin/?username=brianafarasel&repo=Brian-Cafe&theme=github_dark_dimmed)](https://github.com/brianafarasel/Brian-Cafe)
+[![](https://github-readme-stats.vercel.app/api/pin/?username=brianafarasel&repo=SPORT-BOOKING&theme=github_dark_dimmed)](https://github.com/brianafarasel/SPORT-BOOKING)
+
+### Top Languages 📊
+
+<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=brianafarasel&show_icons=true&locale=en&layout=compact&langs_count=8&theme=github_dark_dimmed" alt="Top languages" width="350">
+
+### GitHub Stats 📈
+
+![Brian's GitHub stats](https://github-readme-stats.vercel.app/api?username=brianafarasel&show_icons=true&theme=github_dark_dimmed&rank_icon=github)
+
+### Contribution Graph 🌱
+
+[![Brian's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=brianafarasel&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+### Currently Working On ⚡
+
+<img src="https://next.ossinsight.io/widgets/official/compose-currently-working-on/thumbnail.png?activity_type=all&user_id=241018726&image_size=auto" />
+
+-----
+Last Edited on: 14/12/2026
